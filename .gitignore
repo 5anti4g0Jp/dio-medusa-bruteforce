@@ -1,0 +1,8 @@
+# Logs e resultados de execução (evidências locais, não versionar por padrão)
+scripts/resultado_*.txt
+scripts/scan_*.txt
+scripts/enum4linux_*.txt
+
+# Sistema
+.DS_Store
+Thumbs.db
